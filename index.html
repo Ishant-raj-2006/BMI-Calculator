@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Premium BMI Calculator | Health Insight</title>
+    <meta name="description" content="Calculate your Body Mass Index (BMI) with precision and style. A modern health tool by Antigravity.">
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="background-effects">
+        <div class="blob blob-1"></div>
+        <div class="blob blob-2"></div>
+    </div>
+    
+    <main class="container">
+        <header>
+            <h1>Body Mass <span class="highlight">Index</span></h1>
+            <p>Enter your details below to check your status</p>
+        </header>
+
+        <section class="calculator-card">
+            <div class="input-group">
+                <label for="height">Height (cm)</label>
+                <div class="input-wrapper">
+                    <input type="number" id="height" placeholder="e.g. 175" min="10" max="300" step="0.1">
+                    <span class="unit">cm</span>
+                </div>
+            </div>
+
+            <div class="input-group">
+                <label for="weight">Weight (kg)</label>
+                <div class="input-wrapper">
+                    <input type="number" id="weight" placeholder="e.g. 70" min="1" max="500" step="0.1">
+                    <span class="unit">kg</span>
+                </div>
+            </div>
+
+            <button id="calculate-btn" class="glow-on-hover">Calculate BMI</button>
+        </section>
+
+        <section id="result-section" class="result-card hidden">
+            <div class="result-header">
+                <h3>Your Result</h3>
+                <div class="bmi-value-display">
+                    <span id="bmi-value">0.0</span>
+                </div>
+            </div>
+            
+            <div class="category-info">
+                <p>Status: <strong id="bmi-category">---</strong></p>
+                <div class="status-bar">
+                    <div id="status-indicator"></div>
+                </div>
+            </div>
+
+            <div class="message-container">
+                <p id="bmi-message">Please enter your height and weight to see your health summary.</p>
+            </div>
+            
+            <button id="reset-btn" class="secondary-btn">Reset</button>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
